@@ -1,0 +1,292 @@
+@import '../element-variables.scss';
+
+* {
+  box-sizing: border-box;
+}
+
+.el-form {
+  overflow: hidden;
+  padding: 24px;
+  background-color: #fff;
+  border-radius: 2px;
+}
+
+.col-but {
+  display: flex;
+  height: 58px;
+  align-items: flex-end;
+}
+
+.el-input1642496908124 {
+  width: 100%;
+}
+
+.el-select1642496908126 {
+  width: 100%;
+}
+
+.el-select1642496908127 {
+  width: 100%;
+}
+
+.el-date-picker1642496908130 {
+  width: 100%;
+  margin-bottom: 0 !important;
+}
+
+.el-button1642555625017 {
+  text-align: left;
+}
+
+.el-button1642555625018 {
+  text-align: left;
+}
+
+.grid-row1642555625020 {
+  padding: 11px 12px 11px 12px;
+}
+
+.row {
+  --bs-gutter-x: 0;
+  --bs-gutter-y: 0;
+
+  display: flex;
+  flex-wrap: wrap;
+  padding: 16px 24px;
+  margin-top: 24px;
+  margin-right: calc(var(--bs-gutter-x) / -2);
+  margin-left: calc(var(--bs-gutter-x) / -2);
+  background-color: #fff;
+  border-radius: 2px;
+}
+
+.row > * {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+
+.justify-content-start {
+  justify-content: flex-start !important;
+}
+
+.justify-content-center {
+  justify-content: center !important;
+}
+
+.justify-content-end {
+  justify-content: flex-end !important;
+}
+
+.justify-content-around {
+  justify-content: space-around !important;
+}
+
+.justify-content-between {
+  justify-content: space-between !important;
+}
+
+.align-items-start {
+  align-items: flex-start !important;
+}
+
+.align-items-center {
+  align-items: center !important;
+}
+
+.align-items-end {
+  align-items: flex-end !important;
+}
+
+.col {
+  flex: 1 0 0%;
+}
+
+.row-cols-auto > * {
+  width: auto;
+  flex: 0 0 auto;
+}
+
+.row-cols-1 > * {
+  width: 100%;
+  flex: 0 0 auto;
+}
+
+.row-cols-2 > * {
+  width: 50%;
+  flex: 0 0 auto;
+}
+
+.row-cols-3 > * {
+  width: 33.3333333333%;
+  flex: 0 0 auto;
+}
+
+.row-cols-4 > * {
+  width: 25%;
+  flex: 0 0 auto;
+}
+
+.row-cols-5 > * {
+  width: 20%;
+  flex: 0 0 auto;
+}
+
+.row-cols-6 > * {
+  width: 16.6666666667%;
+  flex: 0 0 auto;
+}
+
+.col-1 {
+  width: 8.3333333333% !important;
+  flex: 0 0 auto;
+}
+
+.col-2 {
+  width: 16.6666666667% !important;
+  flex: 0 0 auto;
+}
+
+.col-3 {
+  width: 25% !important;
+  flex: 0 0 auto;
+}
+
+.col-4 {
+  width: 33.3333333333% !important;
+  flex: 0 0 auto;
+}
+
+.col-5 {
+  width: 41.6666666667% !important;
+  flex: 0 0 auto;
+}
+
+.col-6 {
+  width: 50% !important;
+  flex: 0 0 auto;
+}
+
+.col-7 {
+  width: 58.3333333333% !important;
+  flex: 0 0 auto;
+}
+
+.col-8 {
+  width: 66.6666666667% !important;
+  flex: 0 0 auto;
+}
+
+.col-9 {
+  width: 75% !important;
+  flex: 0 0 auto;
+}
+
+.col-10 {
+  width: 83.3333333333% !important;
+  flex: 0 0 auto;
+}
+
+.col-11 {
+  width: 91.6666666667% !important;
+  flex: 0 0 auto;
+}
+
+.col-12 {
+  width: 100% !important;
+  flex: 0 0 auto;
+}
+
+.col-auto {
+  width: auto !important;
+  flex: 0 0 auto;
+}
+
+.offset-1 {
+  margin-left: 8.3333333333%;
+}
+
+.offset-2 {
+  margin-left: 16.6666666667%;
+}
+
+.offset-3 {
+  margin-left: 25%;
+}
+
+.offset-4 {
+  margin-left: 33.3333333333%;
+}
+
+.offset-5 {
+  margin-left: 41.6666666667%;
+}
+
+.offset-6 {
+  margin-left: 50%;
+}
+
+.offset-7 {
+  margin-left: 58.3333333333%;
+}
+
+.offset-8 {
+  margin-left: 66.6666666667%;
+}
+
+.offset-9 {
+  margin-left: 75%;
+}
+
+.offset-10 {
+  margin-left: 83.3333333333%;
+}
+
+.offset-11 {
+  margin-left: 91.6666666667%;
+}
+
+.el-form--label-top .el-form-item__content {
+  margin-left: 0 !important;
+}
+
+.box-card {
+  margin-bottom: 20px;
+}
+
+.box-card .el-card__header {
+  padding: 0 20px;
+}
+
+.box-card .el-card__header .card-title {
+  color: rgba(0, 0, 0, 0.85);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 42px;
+}
+
+.h31642555625024 {
+  margin: 0;
+  color: #1d2129;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 24px;
+  text-align: left;
+}
+
+.el-button1642555625025 {
+  text-align: left;
+}
+
+.table-box {
+  padding: 0 24px 24px 24px;
+  background-color: #fff;
+  border-radius: 2px;
+}
+
+.el-tabs {
+  height: 54px;
+  border-bottom: 1px solid $--border-color-lighter;
+  background-color: #fff;
+}

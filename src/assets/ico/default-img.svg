@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 112 86" class="design-iconfont" width="128" height="98.28571428571429">
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 0H0V12H2V2H12V0Z" fill="#E5E6EB"></path>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M100 0H112V12H110V2H100V0Z" fill="#E5E6EB"></path>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 86H0V74H2V84H12V86Z" fill="#E5E6EB"></path>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M100 86H112V74H110V84H100V86Z" fill="#E5E6EB"></path>
+  <g filter="url(#54x357wri__filter0_d_1150_21348)">
+    <rect x="16" y="14" width="80" height="58" rx="4" fill="#fff"></rect>
+  </g>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M33.4444 34.8889C30.9998 34.8889 29 32.889 29 30.4443C29 27.9999 30.9998 26 33.4444 26C35.8887 26 37.8889 27.9999 37.8889 30.4443C37.8889 32.889 35.8887 34.8889 33.4444 34.8889Z" fill="#E5E6EB"></path>
+  <path d="M32.6665 59.2778L49.6665 42.7778L66.1665 59.2778" stroke="#E5E6EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M60.1665 52.2778L65.6665 46.7778L78.1665 59.2778" stroke="#E5E6EB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path>
+  <defs>
+    <filter id="54x357wri__filter0_d_1150_21348" x="6" y="4" width="100" height="78" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0"></feFlood>
+      <feColorMatrix in="SourceAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0"></feColorMatrix>
+      <feOffset></feOffset>
+      <feGaussianBlur stdDeviation="5"></feGaussianBlur>
+      <feComposite in2="hardAlpha" operator="out"></feComposite>
+      <feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.08 0"></feColorMatrix>
+      <feBlend in2="BackgroundImageFix"></feBlend>
+      <feBlend in="SourceGraphic" in2="effect1_dropShadow_1150_21348"></feBlend>
+    </filter>
+  </defs>
+</svg>

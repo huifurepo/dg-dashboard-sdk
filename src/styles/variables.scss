@@ -1,0 +1,73 @@
+// base color
+$color-primary: #d69646;
+
+$blue: #324157;
+$light-blue: #3a71a8;
+$red: #c03639;
+$pink: #e65d6e;
+$green: #30b08f;
+$tiffany: #4ab7bd;
+$yellow: #fec171;
+$panGreen: #30b08f;
+
+$primary-color: #1890ff;
+$text-color: rgba(0, 0, 0, 0.65);
+$text-color-secondary: rgba(0, 0, 0, 0.45);
+$font-variant-base: tabular-nums;
+$font-feature-settings-base: 'tnum';
+$font-size-base: 14px;
+$font-size-lg: $font-size-base + 2px;
+$font-size-sm: 12px;
+$heading-1-size: ceil($font-size-base * 2.71);
+$heading-2-size: ceil($font-size-base * 2.14);
+$heading-3-size: ceil($font-size-base * 1.71);
+$heading-4-size: ceil($font-size-base * 1.42);
+$line-height-base: 1.5;
+$border-radius-base: 4px;
+$border-radius-sm: 2px;
+
+$padding-lg: 24px; // containers
+$padding-md: 16px; // small containers and buttons
+$padding-sm: 12px; // Form controls and items
+$padding-xs: 8px; // small items
+
+$list-header-background: transparent;
+$list-footer-background: transparent;
+$list-empty-text-padding: $padding-md;
+$list-item-padding: $padding-sm 0;
+$list-item-meta-margin-bottom: $padding-md;
+$list-item-meta-avatar-margin-right: $padding-md;
+$list-item-meta-title-margin-bottom: $padding-sm;
+
+// Border color
+$border-color-base: hsv(0, 0, 85%); // base border outline a component
+$border-color-split: hsv(0, 0, 91%); // split border inside a component
+$border-color-inverse: white;
+$border-width-base: 1px; // width of the border for a component
+$border-style-base: solid; // style of a components border
+
+// sidebar
+$menuText: #fff;
+$menuActiveText: #409eff;
+$subMenuActiveText: #f4f4f5; // https://github.com/ElemeFE/element/issues/12951
+
+$menuBg: #324156;
+$menuHover: transparent;
+
+$subMenuBg: transparent;
+$subMenuHover: transparent;
+
+$sideBarWidth: 200px;
+
+// the :export directive is the magic sauce for webpack
+// https://www.bluematador.com/blog/how-to-share-variables-between-js-and-sass
+:export {
+  menuactivetext: $menuActiveText;
+  menubg: $menuBg;
+  menuhover: $menuHover;
+  menutext: $menuText;
+  sidebarwidth: $sideBarWidth;
+  submenuactivetext: $subMenuActiveText;
+  submenubg: $subMenuBg;
+  submenuhover: $subMenuHover;
+}

@@ -1,0 +1,31 @@
+ # 源代码目录
+src/
+
+# 开发相关文件
+*.log
+.DS_Store
+
+# 构建工具配置
+rollup.config.js
+babel.config.js
+.eslintrc.js
+.prettierrc
+
+# 开发依赖
+node_modules/
+
+# 测试文件
+test/
+tests/
+__tests__/
+
+# 文档
+docs/
+*.md
+!README.md
+visualizer/
+
+# 其他
+.git/
+.gitignore
+.npmignore

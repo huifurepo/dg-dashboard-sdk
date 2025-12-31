@@ -1,0 +1,393 @@
+// cover some element-ui styles
+
+@import './element-variables.scss';
+
+.el-breadcrumb__inner,
+.el-breadcrumb__inner a {
+  font-weight: 400 !important;
+}
+
+.el-upload {
+  input[type='file'] {
+    display: none !important;
+  }
+}
+
+.el-upload__input {
+  display: none;
+}
+
+.cell {
+  .el-tag {
+    margin-right: 0;
+  }
+}
+
+.small-padding {
+  .cell {
+    padding-right: 5px;
+    padding-left: 5px;
+  }
+}
+
+.fixed-width {
+  .el-button--mini {
+    min-width: 60px;
+    padding: 7px 10px;
+  }
+}
+
+.status-col {
+  .cell {
+    padding: 0 10px;
+    text-align: center;
+
+    .el-tag {
+      margin-right: 0;
+    }
+  }
+}
+
+// to fixed https://github.com/ElemeFE/element/issues/2461
+.el-dialog {
+  position: relative;
+  left: 0;
+  margin: 0 auto;
+  transform: none;
+}
+
+.el-dialog__header {
+  padding: 12px 16px;
+  border-bottom: solid 1px $--border-color-lighter;
+  font-weight: bold;
+  text-align: center;
+}
+
+.el-dialog__body {
+  padding: 24px;
+}
+
+.el-dialog__footer {
+  padding: 14px 24px;
+  border-top: solid 1px $--border-color-lighter;
+}
+
+// refine element ui upload
+.upload-container {
+  .el-upload {
+    width: 100%;
+
+    .el-upload-dragger {
+      width: 100%;
+      height: 200px;
+    }
+  }
+}
+
+// dropdown
+.el-dropdown-menu {
+  a {
+    display: block;
+  }
+}
+
+// fix date-picker ui bug in filter-item
+.el-range-editor.el-input__inner {
+  display: inline-flex !important;
+}
+
+// to fix el-date-picker css style
+.el-range-separator {
+  box-sizing: content-box;
+}
+
+.el-menu-item,
+.el-submenu__title {
+  background: transparent !important;
+}
+
+.el-menu--vertical > .el-menu--popup {
+  border-radius: 4px;
+}
+
+.el-button--gray-primary {
+  border: none !important;
+  background: #f2f2f2 !important;
+  color: #5677fc !important;
+
+  &:hover {
+    background: #f0f0f0 !important;
+    color: #2c53f0 !important;
+  }
+}
+
+.el-message--toast {
+  top: 50% !important;
+  max-width: 80%;
+  justify-content: center;
+  padding: 10px 20px;
+  border: none;
+  background-color: rgba(17, 17, 17, 0.7);
+  border-radius: 5px;
+  color: #fff;
+  font-size: 13px;
+  transform: translate(-50%, -50%);
+  white-space: normal;
+  word-break: break-all;
+}
+
+.el-radio {
+  padding: 10px 0;
+}
+
+// button
+.el-button {
+  border-radius: 2px;
+  // button type为primary pain的默认样式修改
+  &.el-button--primary.is-plain {
+    background-color: #fff;
+    color: $--color-primary;
+
+    &:focus,
+    &:hover {
+      background: #e7f1ff;
+      color: $--color-primary;
+    }
+  }
+}
+
+.el-dialog__wrapper {
+  .el-dialog__title {
+    font-size: 16px;
+  }
+}
+
+// table
+.el-table {
+  border: 1px solid $--border-color-lighter;
+  border-bottom: none;
+  color: $--color-text-primary;
+  font-size: 14px;
+
+  .el-table__header,
+  .el-table__row {
+    .cell {
+      // height: 30px;
+      line-height: 24px;
+
+      .el-button--text {
+        padding: 0;
+      }
+    }
+  }
+
+  .el-table__header {
+    th {
+      background: $--table-header-background-color;
+      color: $--color-text-primary;
+      font-weight: 400;
+    }
+  }
+
+  .el-table__empty-block {
+    min-height: 480px;
+
+    .el-table__empty-text {
+      color: $--color-text-regular;
+      line-height: 1;
+    }
+  }
+}
+
+// pagination
+.el-pagination {
+  margin-top: 20px;
+  text-align: right;
+
+  button:not([class*='suffix']),
+  span:not([class*='suffix']) {
+    height: 36px;
+    font-size: 12px;
+    line-height: 36px;
+  }
+
+  .el-pagination__total:not([class*='suffix']) {
+    height: 36px;
+    color: $--color-text-primary;
+    font-size: 12px;
+    line-height: 36px;
+  }
+
+  .el-pager {
+    .number,
+    .el-icon {
+      width: 36px;
+      height: 36px;
+      margin: 0 4px;
+      color: $--color-text-regular;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: 36px;
+    }
+
+    .active {
+      box-sizing: border-box;
+      border: 1px solid $--color-primary;
+      border-radius: 2px;
+      color: $--color-primary;
+      font-weight: 500;
+    }
+  }
+
+  .btn-prev {
+    color: $--color-text-regular;
+  }
+
+  .el-pagination__jump {
+    color: $--color-text-primary;
+
+    .el-input__inner {
+      height: 36px;
+      font-size: 14px;
+    }
+  }
+
+  .el-pagination__sizes {
+    .el-input {
+      width: 90px;
+
+      .el-input__inner {
+        height: 36px;
+        color: $--color-text-primary;
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+// 表单样式
+.el-form {
+  .el-form-item {
+    .el-form-item__label {
+      color: $--color-text-primary;
+      font-weight: 400;
+      line-height: 36px;
+    }
+
+    .el-form-item__content {
+      // 弹性布局，某些form组件的高度不定，导致布局错乱; 加上高度导致上传组件高度不够样式错乱
+      // height: 36px;
+      line-height: 36px;
+
+      .el-cascader {
+        line-height: 36px;
+      }
+
+      .el-input__inner {
+        height: 36px;
+      }
+
+      .el-date-editor {
+        .el-range__icon,
+        .el-range-separator {
+          line-height: 28px;
+        }
+      }
+    }
+  }
+
+  &.el-form--label-top {
+    .el-form-item {
+      .el-form-item__label {
+        padding-bottom: 4px;
+        line-height: 22px;
+      }
+    }
+
+    .el-input__inner {
+      height: 36px;
+      line-height: 36px;
+    }
+  }
+}
+
+.el-tooltip__popper {
+  max-width: 60% !important;
+
+  &.normal-tooltips {
+    border: 0 !important;
+    border-radius: 2px;
+    box-shadow: 0 0 8px #d3d3d3;
+
+    .popper__arrow {
+      border-top-color: #fff !important;
+      border-bottom-color: #fff !important;
+    }
+  }
+}
+
+// Descriptions 描述列表
+.el-descriptions {
+  margin-bottom: -16px;
+
+  .el-descriptions__header {
+    height: 22px;
+    margin: 24px 0;
+    color: $--color-text-primary;
+    line-height: 22px;
+
+    .el-descriptions__title {
+      font-size: 14px;
+      font-weight: 500;
+    }
+  }
+
+  .el-descriptions-item__container {
+    min-height: 22px;
+    line-height: 22px;
+
+    .el-descriptions-item__content {
+      color: $--color-text-primary;
+    }
+  }
+
+  .el-descriptions-item__label.has-colon::after {
+    top: 1px;
+    content: '：';
+  }
+
+  .el-descriptions-item__label:not(.is-bordered-label) {
+    margin-right: 4px;
+  }
+
+  :not(.is-bordered) .el-descriptions-item__cell {
+    padding-bottom: 16px !important;
+  }
+}
+
+.el-tree {
+  color: $--color-text-primary;
+  font-size: 14px;
+
+  .el-tree-node__expand-icon {
+    color: $--color-text-primary;
+  }
+
+  .el-tree-node__expand-icon.is-leaf {
+    color: transparent;
+  }
+
+  .el-tree-node__content {
+    height: 32px;
+  }
+}
+
+.el-alert--warning.is-light {
+  border: 1px solid #ffe58f;
+  background-color: #fffbe6 !important;
+  color: $--color-text-primary !important;
+
+  .el-icon-warning {
+    color: #faad14;
+  }
+}

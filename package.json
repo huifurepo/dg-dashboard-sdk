@@ -1,0 +1,67 @@
+{
+  "name": "dg-element",
+  "version": "1.0.0",
+  "description": "斗拱控台组件",
+  "main": "dist/hf-element.umd.js",
+  "module": "dist/hf-element.esm.js",
+  "unpkg": "dist/hf-element.min.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "cross-env NODE_ENV=production rollup -c -w",
+    "build": "cross-env NODE_ENV=production rollup -c",
+    "analyze": "cross-env NODE_ENV=production && ANALYZE=true rollup -c && open visualizer/stats.html",
+    "publish:npm": "nrm use npm && node npmBuild/index.mjs",
+    "publish:huifu_private": "nrm use huifu_private && npm publish"
+  },
+  "keywords": [
+    "vue",
+    "component",
+    "ui",
+    "element-ui"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/plugin-external-helpers": "^7.27.1",
+    "@babel/preset-env": "^7.28.0",
+    "@rollup/plugin-alias": "^5.1.1",
+    "@rollup/plugin-babel": "^6.0.0",
+    "@rollup/plugin-commonjs": "^25.0.0",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.0.0",
+    "@rollup/plugin-terser": "^0.4.0",
+    "@rollup/plugin-url": "^8.0.0",
+    "autoprefixer": "^10.4.14",
+    "babel-core": "^6.26.3",
+    "babel-plugin-external-helpers": "^6.22.0",
+    "babel-preset-env": "^1.7.0",
+    "cssnano": "^6.0.0",
+    "rollup": "^3.20.0",
+    "rollup-plugin-copy": "^3.5.0",
+    "rollup-plugin-postcss": "^4.0.2",
+    "rollup-plugin-vue": "^5.1.9",
+    "cross-env": "7.0.3",
+    "sass": "^1.60.0",
+    "sass-loader": "^10.1.1",
+    "vue": "2.6.11",
+    "vue-async-computed": "^3.8.2",
+    "vue-template-compiler": "2.6.11"
+  },
+  "dependencies": {
+    "axios": "^0.21.4",
+    "dayjs": "^1.10.4",
+    "element-ui": "2.15.7",
+    "lodash-es": "^4.17.21",
+    "moment": "^2.29.4",
+    "vuex": "^3.6.2",
+    "html2canvas": "^1.4.1",
+    "qrcode": "^1.5.0",
+    "jsbarcode": "^3.11.5"
+  },
+  "peerDependencies": {
+    "vue": "2.6.11"
+  }
+}

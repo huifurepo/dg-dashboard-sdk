@@ -1,0 +1,44 @@
+/* theme color */
+$--color-primary: #0d6eff;
+$--color-warning: #ff7d00;
+$--color-danger: #f53f3f;
+$--color-success: #00da9a;
+
+$--color-text-primary: #1d2129;
+$--color-text-regular: #4e5969;
+$--color-text-secondary: #86909c;
+$--color-text-placeholder: #c9cdd4;
+$--color-text-grey: #979797;
+$--tips-background-color: #e8f3ff;
+
+$--font-size-extra-large: 22px;
+$--font-size-large: 20px;
+$--font-size-medium: 18px;
+$--font-size-normal: 14px;
+$--font-weight-primary: 400;
+
+$--box-shadow-base: 0 2px 4px rgba(0, 0, 0, 0.12), 0 0 6px rgba(0, 0, 0, 0.12);
+$--box-shadow-light: 0 2px 12px 0 rgba(0, 0, 0, 0.08);
+
+$--border-color-base: #d9d9d9;
+$--border-color-light: #c9cdd4;
+$--border-color-lighter: #e5e6eb;
+$--border-color-extra-light: #f2f3f5;
+
+$--table-header-background-color: #f2f4f5;
+$--card-header-background-color: #f7f8fa;
+
+$--input-border: 1px solid $--border-color-lighter;
+$--input-border-radius: 2px;
+$--input-placeholder-color: $--border-color-light;
+$--tips-background-color: #e8f3ff;
+
+$--doc-icon: 'https://xx.xxx.com/spin/imgs/icon.doc.png';
+$--xlsx-icon: 'https://xx.xxx.com/spin/imgs/icon.xlsx.png';
+$--pdf-icon: 'https://xx.xxx.com/spin/imgs/icon.pdf.png';
+$--rar-icon: 'https://xx.xxx.com/spin/imgs/icon.rar.png';
+$--txt-icon: 'https://xx.xxx.com/spin/imgs/icon.txt.png';
+$--csv-icon: 'https://xx.xxx.com/spin/imgs/icon.csv.png';
+$--zip-icon: 'https://xx.xxx.com/spin/imgs/icon.zip.png';
+
+// @import '~element-ui/packages/theme-chalk/src/common/var';

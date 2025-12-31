@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="70px" height="69px" viewBox="0 0 70 69">
+  <title>手动取现</title>
+  <defs>
+    <path d="M14,9 L56,9 L56,63.1666667 C56,66.3883277 53.3883277,69 50.1666667,69 L19.8333333,69 C16.6116723,69 14,66.3883277 14,63.1666667 L14,9 L14,9 Z" id="path-1"></path>
+  </defs>
+  <g id="&#x9875;&#x9762;-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+    <g id="&#x753B;&#x677F;" transform="translate(-518.000000, -296.000000)">
+      <g id="&#x7F16;&#x7EC4;-4" transform="translate(518.000000, 296.000000)">
+        <rect id="&#x77E9;&#x5F62;" fill="#FF7D00" x="0" y="0" width="70" height="19" rx="2.91666667"></rect>
+        <mask id="mask-2">
+          <use xlink:href="#path-1"></use>
+        </mask>
+        <use id="&#x8499;&#x7248;" fill="#006EFF" xlink:href="#path-1"></use>
+        <polygon id="&#x77E9;&#x5F62;" fill="#FFFFFF" mask="url(#mask-2)" points="44 10 46.6 10 46.6 70.4393099 44 70.4393099"></polygon>
+        <polygon id="&#x77E9;&#x5F62;&#x5907;&#x4EFD;" fill="#FFFFFF" mask="url(#mask-2)" points="37 10 39.6 10 39.6 70.4393099 37 70.4393099"></polygon>
+        <polygon id="&#x77E9;&#x5F62;" fill="#FFFFFF" mask="url(#mask-2)" points="21 55.8977257 26 54.453025 26 61.5552993 21 63"></polygon>
+        <g id="&#x77E9;&#x5F62;-+-&#x77E9;&#x5F62;&#x5907;&#x4EFD;-&#x8499;&#x7248;" mask="url(#mask-2)">
+          <g transform="translate(14.000000, 9.000000)"></g>
+        </g>
+        <line x1="7.45" y1="10" x2="62.55" y2="10" id="&#x76F4;&#x7EBF;" stroke="#AA5300" stroke-width="2.6" stroke-linecap="round"></line>
+      </g>
+    </g>
+  </g>
+</svg>
