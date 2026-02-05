@@ -349,9 +349,6 @@
         </el-col>
         <el-col v-if="form.cardType !== '0'" :xs="24" :sm="24" :md="12" :lg="8" :xl="8">
           <normal-form-item label="结算人手机号" prop="mp">
-            <!-- <span slot="tooltip" class="licence-tooltip">
-              当注册地址或经营地址为如下地区时此字段为必填；涉及地区：浙江,<br />海南,重庆,河南,江苏,宁波市,黑龙江,吉林,湖南,贵州,陕西,湖北。
-            </span> -->
             <el-input
               v-model.trim="form.mp"
               placeholder="请输入结算人手机号"
@@ -363,10 +360,6 @@
         <el-col v-if="form.cardType === '0'" :xs="24" :sm="24" :md="12" :lg="8" :xl="8">
           <normal-form-item label="开户许可证核准号">
             <div slot="tooltip" class="licence-tooltip">
-              <!--              <span>-->
-              <!--                当注册地址或经营地址为如下地区时此字段为必填；涉及地区：浙江,海南,重庆,河南,江苏,宁波市,黑龙江,吉林,湖南,贵州,陕西,湖北。-->
-              <!--              </span>-->
-              <img src="https://cloudpnrcdn.oss-cn-shanghai.aliyuncs.com/opps/dashboard_sdk/license-demo.jpg" alt="" />
             </div>
             <el-input
               v-model="form.openLicenceNo"

@@ -11,7 +11,7 @@ export default {
   name: 'NormalEmpty',
   props: {
     emptyImg: {
-      default: 'https://cloudpnrcdn.oss-cn-shanghai.aliyuncs.com/opps/dashboard_sdk/empty_table.png',
+      default: require('@/assets/images/empty_table.png')
     },
     emptyTip: {
       default: '暂无数据',
